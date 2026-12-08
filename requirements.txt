@@ -1,0 +1,9 @@
+streamlit
+langchain
+langchain-xai
+python-dotenv
+httpx
+pytest
+langchain-core>=1.2.22
+langsmith
+pydantic>=2
